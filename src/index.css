@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Roboto:wght@300;400;500;700;900&family=JetBrains+Mono:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Roboto', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Montserrat', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+@utility font-display {
+  font-family: var(--font-display);
+}
+
+h1, h2, h3, h4, h5, h6, .font-title {
+  font-family: 'Montserrat', 'Roboto', sans-serif;
+}
+
+@keyframes fluid-pulse {
+  0%, 100% {
+    opacity: 0.35;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.55;
+    transform: scale(1.08);
+  }
+}
+
+@keyframes scanline {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(100%);
+  }
+}
+
+.animate-pulse-slow {
+  animation: fluid-pulse 8s ease-in-out infinite;
+}
+
+.futuristic-glow-gold {
+  box-shadow: 0 0 20px rgba(234, 179, 8, 0.25);
+  border: 1px solid rgba(234, 179, 8, 0.4);
+}
+
+.futuristic-glow-red {
+  box-shadow: 0 0 20px rgba(239, 68, 68, 0.25);
+  border: 1px solid rgba(239, 68, 68, 0.4);
+}
+
+.futuristic-glow-combined {
+  box-shadow: 0 0 25px rgba(239, 68, 68, 0.15), 0 0 25px rgba(234, 179, 8, 0.15);
+}
+
+/* Soft paper-panels for clean light-mode LMS */
+.glass-panel {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.03);
+}
+
+.glass-panel-light {
+  background: #f8fafc;
+  border: 1px solid #f1f5f9;
+}
+
+.cyber-grid {
+  background-color: #f8fafc;
+  background-size: 40px 40px;
+  background-image: linear-gradient(to right, rgba(148, 163, 184, 0.04) 1px, transparent 1px),
+                    linear-gradient(to bottom, rgba(234, 179, 8, 0.03) 1px, transparent 1px);
+}
+

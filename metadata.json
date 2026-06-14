@@ -1,0 +1,6 @@
+{
+  "name": "Plateforme LMS L2",
+  "description": "Portail Éducatif National LMS Camerounais bilingue avec classification par examens (BACC, GCE, BEPC), thème noir-rouge-or d'inspiration nationale et authentification sécurisée intégrée.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
